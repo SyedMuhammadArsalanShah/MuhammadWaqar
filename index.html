@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
   <script>
     document.documentElement.classList.add('js');
@@ -459,6 +460,12 @@
     .contact-link strong { display: block; margin-top: 2px; font-size: 12px; word-break: break-word; }
     .contact-link span { font-size: 16px; color: #8c9bab; }
 
+    .socials { display:flex; flex-wrap:wrap; gap:10px; margin-top:25px; }
+    .social-icon { width:46px; height:46px; border:1px solid var(--line); border-radius:12px; display:grid; place-items:center; background:rgba(255,255,255,.72); color:var(--navy-900); font-size:17px; transition:.25s var(--ease); position:relative; }
+    .social-icon:hover { transform:translateY(-4px); background:var(--navy-900); color:var(--white); border-color:var(--navy-900); box-shadow:0 14px 28px rgba(7,26,51,.16); }
+    .social-icon::after { content:attr(aria-label); position:absolute; left:50%; bottom:calc(100% + 8px); transform:translate(-50%,4px); background:var(--navy-950); color:var(--white); font-size:8px; line-height:1; white-space:nowrap; padding:7px 8px; border-radius:6px; opacity:0; pointer-events:none; transition:.2s ease; letter-spacing:.06em; text-transform:uppercase; }
+    .social-icon:hover::after { opacity:1; transform:translate(-50%,0); }
+
     footer {
       background: var(--navy-950); color: rgba(255,255,255,.55);
       padding: 28px 0; border-top: 1px solid rgba(255,255,255,.08);
@@ -877,17 +884,22 @@
           </div>
 
           <div class="contact-links">
-            <a class="contact-link" href="tel:+923154053438">
+            <a class="contact-link" href="tel:+92315405338">
               <span><small>Phone</small><strong>03154045338</strong></span>
-              <span>↗</span>
+              <span><i class="fa-solid fa-phone"></i></span>
             </a>
             <a class="contact-link" href="mailto:m.waqar.turangzai@gmail.com">
               <span><small>Email</small><strong>m.waqar.turangzai@gmail.com</strong></span>
-              <span>↗</span>
+              <span><i class="fa-solid fa-envelope"></i></span>
             </a>
             <a class="btn btn-primary" href="mailto:m.waqar.turangzai@gmail.com?subject=Professional%20Opportunity%20for%20Muhammad%20Waqar">
-              Email Me ↗
+              Email Me <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
+            <div class="socials" aria-label="Social and contact links">
+              <a class="social-icon" href="https://wa.me/92315405338" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+              <a class="social-icon" href="tel:+92315405338" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+              <a class="social-icon" href="mailto:m.waqar.turangzai@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
           </div>
         </div>
       </div>
